@@ -8,10 +8,10 @@
            },
     "id":  "vaixite.vaixites-long-level-utils",
     "name":  "Vaixite\u0027s Long Level Utils",
-    "version":  "v1.0.0",
-    "changelog":  "- One \u0027Vaix\u0027s Utils\u0027 button in the pause menu replaces the three separate buttons: it opens a menu with the object list, the radar toggle and teleport to %.\n- Teleport handling now runs only for this mod\u0027s teleport to %, so a level\u0027s own teleport portals work normally again (no more instant camera jump).\n- The teleport popups spell out what they do; the editor percent HUD no longer shows the click hint.",
+    "version":  "v1.0.1",
+    "changelog":  "I put all the source code for this project.",
     "developer":  "Vaixite",
-    "description":  "Quality-of-life utilities for playtesting and building very long levels: object radar, teleport to percent, death locating and camera tools.",
+    "description":  "QOL changes",
     "dependencies":  {
                          "geode.node-ids":  "\u003e=v1.23.3"
                      },
