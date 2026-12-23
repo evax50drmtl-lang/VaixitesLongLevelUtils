@@ -2,7 +2,7 @@ name: Release existing artifact
 
 on:
   workflow_run:
-    workflows: ["pls work"]
+    workflows: ["Update version and changelog in mod.json"]
     types: [completed]
   workflow_dispatch:
     inputs:
