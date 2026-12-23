@@ -1,0 +1,44 @@
+name: Build Geode Mod (build61)
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Remove build folder
+        shell: pwsh
+        run: Remove-Item -Recurse -Force build61 -ErrorAction SilentlyContinue
+
+      - name: Geode CLI
+        shell: pwsh
+        run: irm https://raw.githubusercontent.com/geode-sdk/cli/main/install.ps1 | iex
+
+      - name: Geode SDK v6.1.0
+        shell: pwsh
+        run: |
+          geode sdk install
+          geode sdk update v6.1.0
+          geode sdk install-binaries --platform win --version v6.1.0
+
+      - name: Configure into build61
+        shell: pwsh
+        run: cmake -B build61
+
+      - name: Build
+        shell: pwsh
+        run: cmake --build build61 --config RelWithDebInfo
+
+      - name: .geode artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: VaixitesLongLevelUtils
+          path: build61/*.geode
