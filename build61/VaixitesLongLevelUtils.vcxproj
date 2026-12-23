@@ -1,0 +1,460 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{D5F7E029-22C4-3815-A947-5E1CDFAE56A0}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>VaixitesLongLevelUtils</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">VaixitesLongLevelUtils.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">vaixite.vaixites-long-level-utils</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">VaixitesLongLevelUtils.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">vaixite.vaixites-long-level-utils</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">VaixitesLongLevelUtils.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">vaixite.vaixites-long-level-utils</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">VaixitesLongLevelUtils.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">vaixite.vaixites-long-level-utils</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/bindings/bindings" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/bindings-src/bindings/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/nontype_functional-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-src/include" /bigobj /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;GEODE_MOD_ID="vaixite.vaixites-long-level-utils";PROJECT_NAME=VaixitesLongLevelUtils;NOMINMAX;GEODE_GD_VERSION=2.2091;GEODE_COMP_GD_VERSION=22091;GEODE_GD_VERSION_STRING="2.2091";_HAS_ITERATOR_DEBUGGING=0;MAT_JSON_DYNAMIC=1;ARC_FEATURE_TIME=1;CMAKE_INTDIR="Debug";VaixitesLongLevelUtils_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;GEODE_MOD_ID=\"vaixite.vaixites-long-level-utils\";PROJECT_NAME=VaixitesLongLevelUtils;NOMINMAX;GEODE_GD_VERSION=2.2091;GEODE_COMP_GD_VERSION=22091;GEODE_GD_VERSION_STRING=\"2.2091\";_HAS_ITERATOR_DEBUGGING=0;MAT_JSON_DYNAMIC=1;ARC_FEATURE_TIME=1;CMAKE_INTDIR=\"Debug\";VaixitesLongLevelUtils_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\bindings;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\bindings-src\bindings\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\tuliphook-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\result-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\json-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\bindings;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\bindings-src\bindings\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\tuliphook-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\result-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\json-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -P C:/Users/xavie/.geode/sdk-6.1.0/cmake/AIAgentDetection.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\libcocos2d.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\libExtensions.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\glew32.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\fmod.lib;opengl32.lib;delayimp.lib;ws2_32.lib;bindings\Debug\GeodeBindings.lib;_deps\arc-build\Debug\arc.lib;_deps\asp2-build\Debug\asp.lib;_deps\fmt-build\Debug\fmtd.lib;userenv.lib;C:\Users\xavie\.geode\sdk-6.1.0\bin\6.1.0\Geode.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/xavie/.geode/sdk-6.1.0/loader/include/link;C:/Users/xavie/.geode/sdk-6.1.0/loader/include/link/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/Debug/vaixite.vaixites-long-level-utils.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/Debug/vaixite.vaixites-long-level-utils.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem></SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/bindings/bindings" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/bindings-src/bindings/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/nontype_functional-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-src/include" /bigobj /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;GEODE_MOD_ID="vaixite.vaixites-long-level-utils";PROJECT_NAME=VaixitesLongLevelUtils;NOMINMAX;GEODE_GD_VERSION=2.2091;GEODE_COMP_GD_VERSION=22091;GEODE_GD_VERSION_STRING="2.2091";_HAS_ITERATOR_DEBUGGING=0;MAT_JSON_DYNAMIC=1;ARC_FEATURE_TIME=1;CMAKE_INTDIR="Release";VaixitesLongLevelUtils_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;GEODE_MOD_ID=\"vaixite.vaixites-long-level-utils\";PROJECT_NAME=VaixitesLongLevelUtils;NOMINMAX;GEODE_GD_VERSION=2.2091;GEODE_COMP_GD_VERSION=22091;GEODE_GD_VERSION_STRING=\"2.2091\";_HAS_ITERATOR_DEBUGGING=0;MAT_JSON_DYNAMIC=1;ARC_FEATURE_TIME=1;CMAKE_INTDIR=\"Release\";VaixitesLongLevelUtils_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\bindings;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\bindings-src\bindings\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\tuliphook-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\result-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\json-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\bindings;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\bindings-src\bindings\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\tuliphook-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\result-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\json-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -P C:/Users/xavie/.geode/sdk-6.1.0/cmake/AIAgentDetection.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\libcocos2d.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\libExtensions.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\glew32.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\fmod.lib;opengl32.lib;delayimp.lib;ws2_32.lib;bindings\Release\GeodeBindings.lib;_deps\arc-build\Release\arc.lib;_deps\asp2-build\Release\asp.lib;_deps\fmt-build\Release\fmt.lib;userenv.lib;C:\Users\xavie\.geode\sdk-6.1.0\bin\6.1.0\Geode.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/xavie/.geode/sdk-6.1.0/loader/include/link;C:/Users/xavie/.geode/sdk-6.1.0/loader/include/link/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/Release/vaixite.vaixites-long-level-utils.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/Release/vaixite.vaixites-long-level-utils.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem></SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/bindings/bindings" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/bindings-src/bindings/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/nontype_functional-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-src/include" /bigobj /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;GEODE_MOD_ID="vaixite.vaixites-long-level-utils";PROJECT_NAME=VaixitesLongLevelUtils;NOMINMAX;GEODE_GD_VERSION=2.2091;GEODE_COMP_GD_VERSION=22091;GEODE_GD_VERSION_STRING="2.2091";_HAS_ITERATOR_DEBUGGING=0;MAT_JSON_DYNAMIC=1;ARC_FEATURE_TIME=1;CMAKE_INTDIR="MinSizeRel";VaixitesLongLevelUtils_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;GEODE_MOD_ID=\"vaixite.vaixites-long-level-utils\";PROJECT_NAME=VaixitesLongLevelUtils;NOMINMAX;GEODE_GD_VERSION=2.2091;GEODE_COMP_GD_VERSION=22091;GEODE_GD_VERSION_STRING=\"2.2091\";_HAS_ITERATOR_DEBUGGING=0;MAT_JSON_DYNAMIC=1;ARC_FEATURE_TIME=1;CMAKE_INTDIR=\"MinSizeRel\";VaixitesLongLevelUtils_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\bindings;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\bindings-src\bindings\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\tuliphook-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\result-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\json-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\bindings;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\bindings-src\bindings\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\tuliphook-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\result-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\json-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -P C:/Users/xavie/.geode/sdk-6.1.0/cmake/AIAgentDetection.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\libcocos2d.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\libExtensions.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\glew32.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\fmod.lib;opengl32.lib;delayimp.lib;ws2_32.lib;bindings\MinSizeRel\GeodeBindings.lib;_deps\arc-build\MinSizeRel\arc.lib;_deps\asp2-build\MinSizeRel\asp.lib;_deps\fmt-build\MinSizeRel\fmt.lib;userenv.lib;C:\Users\xavie\.geode\sdk-6.1.0\bin\6.1.0\Geode.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/xavie/.geode/sdk-6.1.0/loader/include/link;C:/Users/xavie/.geode/sdk-6.1.0/loader/include/link/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/MinSizeRel/vaixite.vaixites-long-level-utils.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/MinSizeRel/vaixite.vaixites-long-level-utils.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem></SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/bindings/bindings" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/bindings-src/bindings/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/nontype_functional-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-src/include" /external:I "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-src/include" /bigobj /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;GEODE_MOD_ID="vaixite.vaixites-long-level-utils";PROJECT_NAME=VaixitesLongLevelUtils;NOMINMAX;GEODE_GD_VERSION=2.2091;GEODE_COMP_GD_VERSION=22091;GEODE_GD_VERSION_STRING="2.2091";_HAS_ITERATOR_DEBUGGING=0;MAT_JSON_DYNAMIC=1;ARC_FEATURE_TIME=1;CMAKE_INTDIR="RelWithDebInfo";VaixitesLongLevelUtils_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;GEODE_MOD_ID=\"vaixite.vaixites-long-level-utils\";PROJECT_NAME=VaixitesLongLevelUtils;NOMINMAX;GEODE_GD_VERSION=2.2091;GEODE_COMP_GD_VERSION=22091;GEODE_GD_VERSION_STRING=\"2.2091\";_HAS_ITERATOR_DEBUGGING=0;MAT_JSON_DYNAMIC=1;ARC_FEATURE_TIME=1;CMAKE_INTDIR=\"RelWithDebInfo\";VaixitesLongLevelUtils_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\bindings;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\bindings-src\bindings\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\tuliphook-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\result-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\json-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode-deps;C:\Users\xavie\.geode\sdk-6.1.0\loader\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\include;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\cocos\extensions;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\Geode\fmod;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\bindings;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\bindings-src\bindings\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\tuliphook-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\result-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\json-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-src\include;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -P C:/Users/xavie/.geode/sdk-6.1.0/cmake/AIAgentDetection.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\libcocos2d.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\libExtensions.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\glew32.lib;C:\Users\xavie\.geode\sdk-6.1.0\loader\include\link\win64\fmod.lib;opengl32.lib;delayimp.lib;ws2_32.lib;bindings\RelWithDebInfo\GeodeBindings.lib;_deps\arc-build\RelWithDebInfo\arc.lib;_deps\asp2-build\RelWithDebInfo\asp.lib;_deps\fmt-build\RelWithDebInfo\fmt.lib;userenv.lib;C:\Users\xavie\.geode\sdk-6.1.0\bin\6.1.0\Geode.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/xavie/.geode/sdk-6.1.0/loader/include/link;C:/Users/xavie/.geode/sdk-6.1.0/loader/include/link/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/RelWithDebInfo/vaixite.vaixites-long-level-utils.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/RelWithDebInfo/vaixite.vaixites-long-level-utils.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem></SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeCCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeCXXCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeRCCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeSystem.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\mod.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeCCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeCXXCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeRCCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeSystem.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\mod.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeCCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeCXXCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeRCCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeSystem.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\mod.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeCCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeCXXCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeRCCompiler.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\4.2.0-rc3\CMakeSystem.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\mod.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\src\main.cpp" />
+    <ClCompile Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\src\object_radar.cpp" />
+    <ClCompile Include="C:\Users\xavie\.geode\sdk-6.1.0\entry.cpp" />
+    <ClInclude Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include\std23\function_ref.h" />
+    <ClInclude Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include\std23\function.h" />
+    <ClInclude Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include\std23\move_only_function.h" />
+    <ClInclude Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-src\include\std23\__functional_base.h" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\ZERO_CHECK.vcxproj">
+      <Project>{2078099B-1D6F-3757-88AD-BCA329EC97CB}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\bindings\GeodeBindings.vcxproj">
+      <Project>{77E8B5DC-8ED3-3C99-982B-678BDC475C13}</Project>
+      <Name>GeodeBindings</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-build\arc.vcxproj">
+      <Project>{1DE505B7-3870-33DF-9ED8-1C0CF4A5F1EE}</Project>
+      <Name>arc</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-build\asp.vcxproj">
+      <Project>{12A0C77C-C576-37A2-91A1-7A87DF363A2D}</Project>
+      <Name>asp</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\fmt-build\fmt.vcxproj">
+      <Project>{5D66058A-E03F-33BE-B24D-C2386AD63C04}</Project>
+      <Name>fmt</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

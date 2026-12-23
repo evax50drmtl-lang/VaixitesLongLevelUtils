@@ -1,0 +1,20 @@
+^C:\USERS\XAVIE\DOWNLOADS\MOD MAKING\VAIXITES LONG LEVEL UTILS\BUILD61\CMAKEFILES\D7E1A3F7F399E730E19D722E90D7BEBD\VAIXITESLONGLEVELUTILS_PACKAGE.RULE
+setlocal
+C:\Users\xavie\AppData\Local\Microsoft\WinGet\Packages\GeodeSDK.GeodeCLI_Microsoft.Winget.Source_8wekyb3d8bbwe\geode.exe package new "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" --binary "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/RelWithDebInfo/vaixite.vaixites-long-level-utils.dll" --output "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/vaixite.vaixites-long-level-utils.geode"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\XAVIE\DOWNLOADS\MOD MAKING\VAIXITES LONG LEVEL UTILS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

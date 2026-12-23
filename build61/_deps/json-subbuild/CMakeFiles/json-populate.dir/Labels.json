@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/json-populate"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/e7b1371dc7432b8ee692e5046387d4e5/json-populate.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/da1d55ca7b19712523de61eafbcd80f1/json-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/d26005699f51f661f5417a16d807a60e/json-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/d26005699f51f661f5417a16d807a60e/json-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/d26005699f51f661f5417a16d807a60e/json-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/d26005699f51f661f5417a16d807a60e/json-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/d26005699f51f661f5417a16d807a60e/json-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/d26005699f51f661f5417a16d807a60e/json-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/d26005699f51f661f5417a16d807a60e/json-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/CMakeFiles/d26005699f51f661f5417a16d807a60e/json-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"json-populate"
+		],
+		"name" : "json-populate"
+	}
+}

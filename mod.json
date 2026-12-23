@@ -1,0 +1,72 @@
+{
+    "geode":  "6.1.0",
+    "gd":  {
+               "win":  "2.2091",
+               "android":  "2.2091",
+               "mac":  "2.2091",
+               "ios":  "2.2091"
+           },
+    "id":  "vaixite.vaixites-long-level-utils",
+    "name":  "Vaixite\u0027s Long Level Utils",
+    "version":  "v1.0.0",
+    "changelog":  "- One \u0027Vaix\u0027s Utils\u0027 button in the pause menu replaces the three separate buttons: it opens a menu with the object list, the radar toggle and teleport to %.\n- Teleport handling now runs only for this mod\u0027s teleport to %, so a level\u0027s own teleport portals work normally again (no more instant camera jump).\n- The teleport popups spell out what they do; the editor percent HUD no longer shows the click hint.",
+    "developer":  "Vaixite",
+    "description":  "Quality-of-life utilities for playtesting and building very long levels: object radar, teleport to percent, death locating and camera tools.",
+    "dependencies":  {
+                         "geode.node-ids":  "\u003e=v1.23.3"
+                     },
+    "settings":  {
+                     "calc21":  {
+                                    "type":  "bool",
+                                    "default":  false,
+                                    "name":  "Radar: use 2.1 percentage calculation"
+                                },
+                     "decimals":  {
+                                      "type":  "int",
+                                      "default":  4,
+                                      "min":  0,
+                                      "max":  8,
+                                      "name":  "Radar: percentage decimals"
+                                  },
+                     "minDistance":  {
+                                         "type":  "string",
+                                         "default":  "0",
+                                         "name":  "Radar: minimum distance between shown objects (%)"
+                                     },
+                     "excludedIds":  {
+                                         "type":  "string",
+                                         "default":  "",
+                                         "name":  "Radar: excluded object IDs"
+                                     },
+                     "whitelistEnabled":  {
+                                              "type":  "bool",
+                                              "default":  false,
+                                              "name":  "Radar: whitelist mode (only show listed IDs)"
+                                          },
+                     "whitelistIds":  {
+                                          "type":  "string",
+                                          "default":  "",
+                                          "name":  "Radar: whitelisted object IDs"
+                                      },
+                     "showTriggers":  {
+                                          "type":  "bool",
+                                          "default":  false,
+                                          "name":  "Radar: show trigger objects"
+                                      },
+                     "showMarker":  {
+                                        "type":  "bool",
+                                        "default":  true,
+                                        "name":  "Radar: show cyan marker line at next object"
+                                    },
+                     "editorHud":  {
+                                       "type":  "bool",
+                                       "default":  true,
+                                       "name":  "Radar: editor percentage + teleport"
+                                   },
+                     "musicSync":  {
+                                       "type":  "bool",
+                                       "default":  false,
+                                       "name":  "Radar: music sync — 32-bit drift fix"
+                                   }
+                 }
+}

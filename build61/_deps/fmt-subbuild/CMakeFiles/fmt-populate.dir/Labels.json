@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/fmt-populate"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/7f9b952ee7804c259ed21c461664500e/fmt-populate.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/29d9eeadbf86824e7d674adf09f40300/fmt-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/a3ca05c35759cb1863badafcd37f59da/fmt-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/a3ca05c35759cb1863badafcd37f59da/fmt-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/a3ca05c35759cb1863badafcd37f59da/fmt-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/a3ca05c35759cb1863badafcd37f59da/fmt-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/a3ca05c35759cb1863badafcd37f59da/fmt-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/a3ca05c35759cb1863badafcd37f59da/fmt-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/a3ca05c35759cb1863badafcd37f59da/fmt-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-subbuild/CMakeFiles/a3ca05c35759cb1863badafcd37f59da/fmt-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"fmt-populate"
+		],
+		"name" : "fmt-populate"
+	}
+}

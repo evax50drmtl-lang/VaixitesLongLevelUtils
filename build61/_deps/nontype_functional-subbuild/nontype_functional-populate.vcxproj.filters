@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\224154126140e48222f8eadc1eb69b0e\nontype_functional-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\224154126140e48222f8eadc1eb69b0e\nontype_functional-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\224154126140e48222f8eadc1eb69b0e\nontype_functional-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\224154126140e48222f8eadc1eb69b0e\nontype_functional-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\224154126140e48222f8eadc1eb69b0e\nontype_functional-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\224154126140e48222f8eadc1eb69b0e\nontype_functional-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\224154126140e48222f8eadc1eb69b0e\nontype_functional-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\224154126140e48222f8eadc1eb69b0e\nontype_functional-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\5d9870ed026b20229fe0649bf22ea614\nontype_functional-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\b92c5f86e320e1e0b84a8da65cbd8c3b\nontype_functional-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\nontype_functional-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E482FDD6-CCD4-3ACD-8D50-CFCF1F7BCDC3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

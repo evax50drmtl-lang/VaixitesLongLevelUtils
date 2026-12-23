@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\3bc7b6c13521cea670bf5e476e3b4139\asp2-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\3bc7b6c13521cea670bf5e476e3b4139\asp2-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\3bc7b6c13521cea670bf5e476e3b4139\asp2-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\3bc7b6c13521cea670bf5e476e3b4139\asp2-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\3bc7b6c13521cea670bf5e476e3b4139\asp2-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\3bc7b6c13521cea670bf5e476e3b4139\asp2-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\3bc7b6c13521cea670bf5e476e3b4139\asp2-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\3bc7b6c13521cea670bf5e476e3b4139\asp2-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\af4bba39c1a60e242d976c6b388e2045\asp2-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\177bffb7d911566df1d9fb37ef864b47\asp2-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\asp2-subbuild\CMakeFiles\asp2-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C0E1FB59-667A-340F-B611-B7CCF54F97B5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/result-populate"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/15dee91b33cce014d2a25b1c21ad6c16/result-populate.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/6bedbbdd1e1711a5a7813370734789e1/result-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/216fdc5616d380a829eaf74e8a4b2d2e/result-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/216fdc5616d380a829eaf74e8a4b2d2e/result-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/216fdc5616d380a829eaf74e8a4b2d2e/result-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/216fdc5616d380a829eaf74e8a4b2d2e/result-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/216fdc5616d380a829eaf74e8a4b2d2e/result-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/216fdc5616d380a829eaf74e8a4b2d2e/result-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/216fdc5616d380a829eaf74e8a4b2d2e/result-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-subbuild/CMakeFiles/216fdc5616d380a829eaf74e8a4b2d2e/result-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"result-populate"
+		],
+		"name" : "result-populate"
+	}
+}

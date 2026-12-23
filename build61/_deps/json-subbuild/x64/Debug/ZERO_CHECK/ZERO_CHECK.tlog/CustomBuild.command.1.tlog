@@ -1,0 +1,10 @@
+^C:\USERS\XAVIE\DOWNLOADS\MOD MAKING\VAIXITES LONG LEVEL UTILS\BUILD61\_DEPS\JSON-SUBBUILD\CMAKEFILES\E7B1371DC7432B8EE692E5046387D4E5\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-subbuild/json-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,10 @@
+^C:\USERS\XAVIE\DOWNLOADS\MOD MAKING\VAIXITES LONG LEVEL UTILS\BUILD61\_DEPS\ASP2-SRC\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

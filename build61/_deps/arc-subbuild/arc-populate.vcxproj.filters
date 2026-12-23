@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\8774bfc163effa2a2846801d6c85e37a\arc-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\8774bfc163effa2a2846801d6c85e37a\arc-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\8774bfc163effa2a2846801d6c85e37a\arc-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\8774bfc163effa2a2846801d6c85e37a\arc-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\8774bfc163effa2a2846801d6c85e37a\arc-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\8774bfc163effa2a2846801d6c85e37a\arc-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\8774bfc163effa2a2846801d6c85e37a\arc-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\8774bfc163effa2a2846801d6c85e37a\arc-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\96e55624dbc7059e6ae9648fe07c71e0\arc-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\6f9758533016542e19ec31d96ffdd5bf\arc-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\arc-subbuild\CMakeFiles\arc-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4ACF2E1A-89CD-3040-8187-9FF222982569}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

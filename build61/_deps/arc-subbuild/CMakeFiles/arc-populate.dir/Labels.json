@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/arc-populate"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/6f9758533016542e19ec31d96ffdd5bf/arc-populate.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/96e55624dbc7059e6ae9648fe07c71e0/arc-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/8774bfc163effa2a2846801d6c85e37a/arc-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/8774bfc163effa2a2846801d6c85e37a/arc-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/8774bfc163effa2a2846801d6c85e37a/arc-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/8774bfc163effa2a2846801d6c85e37a/arc-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/8774bfc163effa2a2846801d6c85e37a/arc-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/8774bfc163effa2a2846801d6c85e37a/arc-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/8774bfc163effa2a2846801d6c85e37a/arc-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-subbuild/CMakeFiles/8774bfc163effa2a2846801d6c85e37a/arc-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"arc-populate"
+		],
+		"name" : "arc-populate"
+	}
+}

@@ -1,0 +1,10 @@
+^C:\USERS\XAVIE\DOWNLOADS\MOD MAKING\VAIXITES LONG LEVEL UTILS\BUILD61\_DEPS\ASP2-SUBBUILD\CMAKEFILES\177BFFB7D911566DF1D9FB37EF864B47\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-subbuild" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-subbuild/asp2-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

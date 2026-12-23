@@ -1,0 +1,16 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/geode/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/result-build/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-build/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/nontype_functional-build/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/fmt-build/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/asp2-build/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/arc-build/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-build/cmake_install.cmake",
+		"C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/bindings/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

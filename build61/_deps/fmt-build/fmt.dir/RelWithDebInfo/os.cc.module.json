@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "fmt.dir\\RelWithDebInfo\\os.obj",
+            "outputs": [
+                "C:\\Users\\xavie\\Downloads\\Mod Making\\Vaixites Long Level Utils\\build61\\_deps\\fmt-build\\RelWithDebInfo\\fmt.pdb",
+                "fmt.dir\\RelWithDebInfo\\"
+            ],
+            "requires": []
+        }
+    ]
+}

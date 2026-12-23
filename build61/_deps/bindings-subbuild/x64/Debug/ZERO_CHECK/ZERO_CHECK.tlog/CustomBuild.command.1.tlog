@@ -1,0 +1,10 @@
+^C:\USERS\XAVIE\DOWNLOADS\MOD MAKING\VAIXITES LONG LEVEL UTILS\BUILD61\_DEPS\BINDINGS-SUBBUILD\CMAKEFILES\5BF45B39E726C1E73584C2695BC23B4A\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/bindings-subbuild" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/bindings-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/bindings-subbuild/bindings-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\_deps\nontype_functional-subbuild\CMakeFiles\b92c5f86e320e1e0b84a8da65cbd8c3b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E482FDD6-CCD4-3ACD-8D50-CFCF1F7BCDC3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

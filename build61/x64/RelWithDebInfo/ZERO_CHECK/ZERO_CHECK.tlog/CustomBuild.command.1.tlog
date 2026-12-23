@@ -1,0 +1,10 @@
+^C:\USERS\XAVIE\DOWNLOADS\MOD MAKING\VAIXITES LONG LEVEL UTILS\BUILD61\CMAKEFILES\D7E1A3F7F399E730E19D722E90D7BEBD\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/VaixitesLongLevelUtils.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

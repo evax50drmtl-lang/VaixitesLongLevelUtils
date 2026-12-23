@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/tuliphook-populate"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/0307452038f996f15b200ed4e512b833/tuliphook-populate.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/2a3efb8ba4019a026c4a37b3552c3045/tuliphook-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/390b0a2aa573db491ce1629974869d70/tuliphook-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/390b0a2aa573db491ce1629974869d70/tuliphook-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/390b0a2aa573db491ce1629974869d70/tuliphook-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/390b0a2aa573db491ce1629974869d70/tuliphook-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/390b0a2aa573db491ce1629974869d70/tuliphook-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/390b0a2aa573db491ce1629974869d70/tuliphook-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/390b0a2aa573db491ce1629974869d70/tuliphook-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/tuliphook-subbuild/CMakeFiles/390b0a2aa573db491ce1629974869d70/tuliphook-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"tuliphook-populate"
+		],
+		"name" : "tuliphook-populate"
+	}
+}

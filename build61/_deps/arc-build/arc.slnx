@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="ALL_BUILD.vcxproj" Id="107dfc0c-3473-3735-bab1-31acacef79cc">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="arc.vcxproj"/>
+	</Project>
+	<Project Path="INSTALL.vcxproj" Id="fb51463f-ef85-3791-af43-d7e1f454cef2">
+		<BuildDependency Project="ALL_BUILD.vcxproj"/>
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="../../ZERO_CHECK.vcxproj" Id="2078099b-1d6f-3757-88ad-bca329ec97cb"/>
+	<Project Path="arc.vcxproj" Id="1de505b7-3870-33df-9ed8-1c0cf4a5f1ee">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../asp2-build/asp.vcxproj"/>
+		<BuildDependency Project="../fmt-build/fmt.vcxproj"/>
+	</Project>
+	<Project Path="../asp2-build/asp.vcxproj" Id="12a0c77c-c576-37a2-91a1-7a87df363a2d">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../fmt-build/fmt.vcxproj"/>
+	</Project>
+	<Project Path="../fmt-build/fmt.vcxproj" Id="5d66058a-e03f-33be-b24d-c2386ad63c04">
+		<BuildDependency Project="../../ZERO_CHECK.vcxproj"/>
+	</Project>
+</Solution>
