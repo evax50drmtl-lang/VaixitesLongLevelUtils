@@ -7,22 +7,28 @@ on:
   workflow_dispatch:
     inputs:
       run_id:
-        description: "Release Things"
+        description: "ID"
         required: true
       tag:
         description: "Release Tag"
-        required: true
+        required: false
+        default: ""
 
 jobs:
   release:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    if: >-
+      ${{
+        github.event_name == 'workflow_dispatch' ||
+        (github.event.workflow_run.conclusion == 'success' &&
+         startsWith(github.event.workflow_run.head_branch, 'v'))
+      }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
       actions: read
 
     steps:
-      - name: Publish 1
+      - name: Download artifact from the run
         uses: actions/download-artifact@v5
         with:
           name: VaixitesLongLevelUtils
@@ -30,11 +36,24 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           run-id: ${{ inputs.run_id || github.event.workflow_run.id }}
 
-      - name: Publish 2
+      - name: Compute tag and release name
+        id: meta
+        shell: bash
+        run: |
+          TAG="${{ inputs.tag }}"
+          if [ -z "$TAG" ]; then
+            TAG="build-${{ github.run_number }}"
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "name=Vaixites Long Level Utils $TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Create new Release
         uses: softprops/action-gh-release@v3
         with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: ${{ steps.meta.outputs.name }}
           files: release-assets/*.geode
-          tag_name: ${{ inputs.tag || github.event.workflow_run.head_branch }}
           generate_release_notes: true
+          make_latest: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
