@@ -108,9 +108,9 @@
     </Midl>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\xavie\.geode\sdk-6.1.0\CMakeLists.txt">
+    <CustomBuild Include="C:\Users\xavie\.geode\sdk\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/xavie/.geode/sdk-6.1.0/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/xavie/.geode/sdk/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/geode/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
@@ -120,10 +120,10 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FetchContent.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\AIAgentDetection.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\CPM.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\GeodeFile.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\Platform.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\PlatformDetect.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\cmake\CPM_0.42.1.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FetchContent.cmake;C:\Users\xavie\.geode\sdk\cmake\AIAgentDetection.cmake;C:\Users\xavie\.geode\sdk\cmake\CPM.cmake;C:\Users\xavie\.geode\sdk\cmake\GeodeFile.cmake;C:\Users\xavie\.geode\sdk\cmake\Platform.cmake;C:\Users\xavie\.geode\sdk\cmake\PlatformDetect.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\cmake\CPM_0.42.1.cmake;%(AdditionalInputs)</AdditionalInputs>
       <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/xavie/.geode/sdk-6.1.0/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/xavie/.geode/sdk/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/geode/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
@@ -133,10 +133,10 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FetchContent.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\AIAgentDetection.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\CPM.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\GeodeFile.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\Platform.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\PlatformDetect.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\cmake\CPM_0.42.1.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FetchContent.cmake;C:\Users\xavie\.geode\sdk\cmake\AIAgentDetection.cmake;C:\Users\xavie\.geode\sdk\cmake\CPM.cmake;C:\Users\xavie\.geode\sdk\cmake\GeodeFile.cmake;C:\Users\xavie\.geode\sdk\cmake\Platform.cmake;C:\Users\xavie\.geode\sdk\cmake\PlatformDetect.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\cmake\CPM_0.42.1.cmake;%(AdditionalInputs)</AdditionalInputs>
       <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/xavie/.geode/sdk-6.1.0/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/xavie/.geode/sdk/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/geode/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
@@ -146,10 +146,10 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FetchContent.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\AIAgentDetection.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\CPM.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\GeodeFile.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\Platform.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\PlatformDetect.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\cmake\CPM_0.42.1.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FetchContent.cmake;C:\Users\xavie\.geode\sdk\cmake\AIAgentDetection.cmake;C:\Users\xavie\.geode\sdk\cmake\CPM.cmake;C:\Users\xavie\.geode\sdk\cmake\GeodeFile.cmake;C:\Users\xavie\.geode\sdk\cmake\Platform.cmake;C:\Users\xavie\.geode\sdk\cmake\PlatformDetect.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\cmake\CPM_0.42.1.cmake;%(AdditionalInputs)</AdditionalInputs>
       <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/xavie/.geode/sdk-6.1.0/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/xavie/.geode/sdk/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils" "-BC:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61" --check-stamp-file "C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/geode/CMakeFiles/generate.stamp"
 if %errorlevel% neq 0 goto :cmEnd
@@ -159,7 +159,7 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FetchContent.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\AIAgentDetection.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\CPM.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\GeodeFile.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\Platform.cmake;C:\Users\xavie\.geode\sdk-6.1.0\cmake\PlatformDetect.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\cmake\CPM_0.42.1.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FetchContent.cmake;C:\Users\xavie\.geode\sdk\cmake\AIAgentDetection.cmake;C:\Users\xavie\.geode\sdk\cmake\CPM.cmake;C:\Users\xavie\.geode\sdk\cmake\GeodeFile.cmake;C:\Users\xavie\.geode\sdk\cmake\Platform.cmake;C:\Users\xavie\.geode\sdk\cmake\PlatformDetect.cmake;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\CMakeFiles\cmake.verify_globs;C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\cmake\CPM_0.42.1.cmake;%(AdditionalInputs)</AdditionalInputs>
       <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\build61\geode\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>

@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/xavie/.geode/sdk-6.1.0
+# Install script for directory: C:/Users/xavie/.geode/sdk
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

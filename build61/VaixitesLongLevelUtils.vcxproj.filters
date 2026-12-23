@@ -7,7 +7,7 @@
     <ClCompile Include="C:\Users\xavie\Downloads\Mod Making\Vaixites Long Level Utils\src\object_radar.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\xavie\.geode\sdk-6.1.0\entry.cpp">
+    <ClCompile Include="C:\Users\xavie\.geode\sdk\entry.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

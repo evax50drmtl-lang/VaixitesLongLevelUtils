@@ -569,7 +569,7 @@ geode-sdk_BINARY_DIR:STATIC=C:/Users/xavie/Downloads/Mod Making/Vaixites Long Le
 geode-sdk_IS_TOP_LEVEL:STATIC=OFF
 
 //Value Computed by CMake
-geode-sdk_SOURCE_DIR:STATIC=C:/Users/xavie/.geode/sdk-6.1.0
+geode-sdk_SOURCE_DIR:STATIC=C:/Users/xavie/.geode/sdk
 
 //Value Computed by CMake
 mat-json_BINARY_DIR:STATIC=C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/_deps/json-build

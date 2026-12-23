@@ -2,11 +2,11 @@
 C:/Program Files/CMake/share/cmake-4.2/Modules/CheckCXXCompilerFlag.cmake
 C:/Program Files/CMake/share/cmake-4.2/Modules/ExternalProject/shared_internal_commands.cmake
 C:/Program Files/CMake/share/cmake-4.2/Modules/FetchContent.cmake
-C:/Users/xavie/.geode/sdk-6.1.0/CMakeLists.txt
-C:/Users/xavie/.geode/sdk-6.1.0/cmake/AIAgentDetection.cmake
-C:/Users/xavie/.geode/sdk-6.1.0/cmake/CPM.cmake
-C:/Users/xavie/.geode/sdk-6.1.0/cmake/GeodeFile.cmake
-C:/Users/xavie/.geode/sdk-6.1.0/cmake/Platform.cmake
-C:/Users/xavie/.geode/sdk-6.1.0/cmake/PlatformDetect.cmake
+C:/Users/xavie/.geode/sdk/CMakeLists.txt
+C:/Users/xavie/.geode/sdk/cmake/AIAgentDetection.cmake
+C:/Users/xavie/.geode/sdk/cmake/CPM.cmake
+C:/Users/xavie/.geode/sdk/cmake/GeodeFile.cmake
+C:/Users/xavie/.geode/sdk/cmake/Platform.cmake
+C:/Users/xavie/.geode/sdk/cmake/PlatformDetect.cmake
 C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/CMakeFiles/cmake.verify_globs
 C:/Users/xavie/Downloads/Mod Making/Vaixites Long Level Utils/build61/cmake/CPM_0.42.1.cmake
