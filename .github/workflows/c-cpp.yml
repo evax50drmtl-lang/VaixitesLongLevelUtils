@@ -7,24 +7,33 @@ on:
     branches: [ "main" ]
   workflow_dispatch:
 
+env:
+  # Repo has LFS-tracked .pdb files; don't try to smudge them during checkout.
+  # The compiler regenerates the .pdb files anyway, so CI doesn't need them.
+  GIT_LFS_SKIP_SMUDGE: 1
+
 jobs:
   build:
     runs-on: windows-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Remove build folder
         shell: pwsh
         run: Remove-Item -Recurse -Force build61 -ErrorAction SilentlyContinue
 
-      - name: Geode CLI
-        shell: pwsh
-        run: irm https://raw.githubusercontent.com/geode-sdk/cli/main/install.ps1 | iex
-
-      - name: Geode SDK v6.1.0
+      - name: Install Geode CLI and SDK v6.1.0
         shell: pwsh
         run: |
+          irm https://raw.githubusercontent.com/geode-sdk/cli/main/install.ps1 | iex
+
+          # Make sure the CLI is usable in this same step
+          $cliDir = Join-Path $env:USERPROFILE ".geode\cli"
+          if (Test-Path $cliDir) { $env:Path = "$cliDir;$env:Path" }
+          $env:Path = "$env:USERPROFILE\geode;$env:Path"
+
+          geode --version
           geode sdk install
           geode sdk update v6.1.0
           geode sdk install-binaries --platform win --version v6.1.0
@@ -42,3 +51,4 @@ jobs:
         with:
           name: VaixitesLongLevelUtils
           path: build61/*.geode
+          if-no-files-found: error
