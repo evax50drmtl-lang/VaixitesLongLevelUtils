@@ -8,13 +8,13 @@ on:
   workflow_dispatch:
 
 env:
-  # Repo has LFS-tracked .pdb files; don't try to smudge them during checkout.
-  # The compiler regenerates the .pdb files anyway, so CI doesn't need them.
   GIT_LFS_SKIP_SMUDGE: 1
 
 jobs:
   build:
     runs-on: windows-latest
+    env:
+      GEODE_SDK: ${{ github.workspace }}/.geode-sdk
 
     steps:
       - uses: actions/checkout@v5
@@ -23,18 +23,30 @@ jobs:
         shell: pwsh
         run: Remove-Item -Recurse -Force build61 -ErrorAction SilentlyContinue
 
-      - name: Install Geode CLI and SDK v6.1.0
+      - name: Install Geode CLI
         shell: pwsh
         run: |
-          irm https://raw.githubusercontent.com/geode-sdk/cli/main/install.ps1 | iex
+          $headers = @{ "User-Agent" = "actions"; "Authorization" = "Bearer ${{ github.token }}" }
+          $release = Invoke-RestMethod -Uri "https://api.github.com/repos/geode-sdk/cli/releases/latest" -Headers $headers
+          $asset = $release.assets | Where-Object { $_.name -like "*-win.zip" } | Select-Object -First 1
+          if (-not $asset) { throw "No Windows CLI zip found in latest CLI release" }
 
-          # Make sure the CLI is usable in this same step
-          $cliDir = Join-Path $env:USERPROFILE ".geode\cli"
-          if (Test-Path $cliDir) { $env:Path = "$cliDir;$env:Path" }
-          $env:Path = "$env:USERPROFILE\geode;$env:Path"
+          $zip = "$env:RUNNER_TEMP\geode-cli.zip"
+          Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $zip
+          $dir = "$env:RUNNER_TEMP\geode-cli"
+          Expand-Archive $zip -DestinationPath $dir -Force
 
-          geode --version
-          geode sdk install
+          "$dir" | Out-File -FilePath $env:GITHUB_PATH -Append
+          & "$dir\geode.exe" --version
+
+      - name: Install Geode SDK v6.1.0
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path "$env:RUNNER_TEMP\gd\geode\mods" | Out-Null
+          geode profile add --name CI "$env:RUNNER_TEMP\gd\GeometryDash.exe" win
+
+          New-Item -ItemType Directory -Force -Path "$env:GEODE_SDK" | Out-Null
+          geode sdk install "$env:GEODE_SDK"
           geode sdk update v6.1.0
           geode sdk install-binaries --platform win --version v6.1.0
 
